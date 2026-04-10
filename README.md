@@ -1,4 +1,4 @@
-# 🚀 AI 기반 이커머스 데이터 인텔리전스 파이프라인 구축 프로젝트
+# AI 기반 이커머스 데이터 인텔리전스 파이프라인 구축 프로젝트
 
 ## 1. 프로젝트 개요
 - **목표**: 대규모 이커머스 데이터셋과 실시간 웹 데이터를 결합하여, AI 분석이 가미된 비즈니스 인사이트 대시보드를 구축하고 상용화 가능한 수준의 데이터 공급망을 설계함.
@@ -40,7 +40,7 @@
 - "AWS 비용을 30% 절감하기 위한 아키텍처 설계 의사결정 과정"
 
 
-### 🛡️ Infrastructure & Security Strategy
+### Infrastructure & Security Strategy
 - **Network**: Custom VPC 구성 (Public/Private Subnet 분리)
 - **Database Security**: RDS를 Private Subnet에 격리하여 외부 직접 노출 차단.
 - **Cost Optimization**: 
